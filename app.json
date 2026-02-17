@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "fluid-colors-app",
-    "slug": "fluid-colors-app",
+    "name": "IzhFluid",
+    "slug": "izh-fluid",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "fluidcolorsapp",
+    "scheme": "izhfluid",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
